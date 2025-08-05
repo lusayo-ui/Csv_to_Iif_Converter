@@ -1,0 +1,19 @@
+!TRNS	TRNSID	TRNSTYPE	DATE	ACCNT	NAME	AMOUNT	DOCNUM	MEMO
+!SPL	SPLID	TRNSTYPE	DATE	ACCNT	NAME	AMOUNT	DOCNUM	MEMO
+!ENDTRNS
+
+TRNS	5	GENERAL JOURNAL	01/15/2023	Office Expenses	Office Depot	125.50		Printer paper and pens
+SPL	5	GENERAL JOURNAL	01/15/2023			-125.50		Printer paper and pens
+ENDTRNS
+TRNS	8	GENERAL JOURNAL	01/16/2023	Meals and Entertainment	Local Cafe	85.75		Meeting with client A
+SPL	8	GENERAL JOURNAL	01/16/2023			-85.75		Meeting with client A
+ENDTRNS
+TRNS	11	GENERAL JOURNAL	01/17/2023	Internet Expenses	Hosting Company	199.99		Annual hosting renewal
+SPL	11	GENERAL JOURNAL	01/17/2023			-199.99		Annual hosting renewal
+ENDTRNS
+TRNS	14	GENERAL JOURNAL	01/18/2023	Consulting Income	Client B	-1500.00		Project completion payment
+SPL	14	GENERAL JOURNAL	01/18/2023			1500.00		Project completion payment
+ENDTRNS
+TRNS	17	GENERAL JOURNAL	01/19/2023	Software Expenses	Software Inc	29.99		Monthly subscription
+SPL	17	GENERAL JOURNAL	01/19/2023			-29.99		Monthly subscription
+ENDTRNS
